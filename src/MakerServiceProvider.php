@@ -36,9 +36,9 @@ class MakerServiceProvider extends ServiceProvider
         \Apie\ServiceProviderGenerator\TagMap::register(
             $this->app,
             \Apie\Maker\Command\ApieCreateDomainCommand::class,
-            array(
-              0 =>
-              array(
+            array (
+              0 => 
+              array (
                 'name' => 'console.command',
               ),
             )
@@ -55,7 +55,7 @@ class MakerServiceProvider extends ServiceProvider
         \Apie\ServiceProviderGenerator\TagMap::register(
             $this->app,
             \Apie\Maker\BoundedContext\Services\CodeWriter::class,
-            array(
+            array (
               0 => 'apie.context',
             )
         );
@@ -71,7 +71,7 @@ class MakerServiceProvider extends ServiceProvider
         \Apie\ServiceProviderGenerator\TagMap::register(
             $this->app,
             \Apie\Maker\ContextBuilders\AddMakerConfigToContext::class,
-            array(
+            array (
               0 => 'apie.core.context_builder',
             )
         );
