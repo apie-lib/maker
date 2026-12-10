@@ -175,7 +175,6 @@ final class CodeWriter
                 $getter->setBody($body . 'return $this->' . $propertyName . ';');
             }
         }
-        // TODO sort constructor arguments in without default value and with default value
         $constructorArguments = $constructor->getParameters();
         $withDefaultValues = [];
         $withoutDefaultValues = [];
